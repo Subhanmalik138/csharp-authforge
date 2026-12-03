@@ -1,0 +1,50 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{D8A2D162-026A-4ED4-8F68-6FA049DB975A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuthForge.Core", "src\AuthForge.Core\AuthForge.Core.csproj", "{F55870FE-8627-41F1-8122-AD815982B2CF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuthForge.Server", "src\AuthForge.Server\AuthForge.Server.csproj", "{46C9E624-8A79-40ED-BCE6-25DAF4336E7E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuthForge.Cli", "src\AuthForge.Cli\AuthForge.Cli.csproj", "{28D392A3-3ACB-4297-A35E-23EDD0EB93F4}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{8754F75E-7D78-4D65-A89E-E75FCE26668D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuthForge.Tests", "tests\AuthForge.Tests\AuthForge.Tests.csproj", "{1032186A-9CBA-453F-A134-04B16CEB97DD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F55870FE-8627-41F1-8122-AD815982B2CF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F55870FE-8627-41F1-8122-AD815982B2CF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F55870FE-8627-41F1-8122-AD815982B2CF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F55870FE-8627-41F1-8122-AD815982B2CF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{46C9E624-8A79-40ED-BCE6-25DAF4336E7E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{46C9E624-8A79-40ED-BCE6-25DAF4336E7E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{46C9E624-8A79-40ED-BCE6-25DAF4336E7E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{46C9E624-8A79-40ED-BCE6-25DAF4336E7E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{28D392A3-3ACB-4297-A35E-23EDD0EB93F4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{28D392A3-3ACB-4297-A35E-23EDD0EB93F4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{28D392A3-3ACB-4297-A35E-23EDD0EB93F4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{28D392A3-3ACB-4297-A35E-23EDD0EB93F4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1032186A-9CBA-453F-A134-04B16CEB97DD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1032186A-9CBA-453F-A134-04B16CEB97DD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1032186A-9CBA-453F-A134-04B16CEB97DD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1032186A-9CBA-453F-A134-04B16CEB97DD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{F55870FE-8627-41F1-8122-AD815982B2CF} = {D8A2D162-026A-4ED4-8F68-6FA049DB975A}
+		{46C9E624-8A79-40ED-BCE6-25DAF4336E7E} = {D8A2D162-026A-4ED4-8F68-6FA049DB975A}
+		{28D392A3-3ACB-4297-A35E-23EDD0EB93F4} = {D8A2D162-026A-4ED4-8F68-6FA049DB975A}
+		{1032186A-9CBA-453F-A134-04B16CEB97DD} = {8754F75E-7D78-4D65-A89E-E75FCE26668D}
+	EndGlobalSection
+EndGlobal

@@ -31,6 +31,9 @@ public sealed class JwtIssuer
 
     public string KeyId => _keyId;
 
+    /// <summary>The RSA key (public half is used for verification and JWKS).</summary>
+    public RSA PublicKey => _key;
+
     /// <summary>Issues a signed access token. <paramref name="subject"/> is the username, or the client id for client-credentials tokens.</summary>
     public string Issue(string issuer, string subject, string audience, IEnumerable<string> scopes, string clientId, TimeSpan lifetime, IClock clock)
     {
@@ -77,7 +80,7 @@ public sealed class JwtIssuer
     }
 
     /// <summary>Exports the private key as PEM so it survives restarts.</summary>
-    public string ExportPrivateKeyPem() => _key.ExportRSAPrivateKeyPem();
+    public string ExportPrivateKeyPem() => _key.ExportPkcs8PrivateKeyPem();
 
     public static RSA ImportPrivateKeyPem(string pem)
     {

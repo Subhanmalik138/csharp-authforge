@@ -1,3 +1,5 @@
-// Placeholder — replaced by the real HTTP server in a later patch.
-Console.WriteLine("AuthForge server: not implemented yet.");
-return 0;
+using AuthForge.Server;
+
+// The server binary is a thin wrapper: all behaviour lives in ServerHost
+// (so tests can host the real app in-process) and AuthForge.Core.
+return await ServerHost.RunAsync(args);

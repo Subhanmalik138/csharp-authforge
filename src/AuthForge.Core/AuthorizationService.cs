@@ -20,8 +20,9 @@ public static class SigningKeys
         if (pem is null)
         {
             var (key, keyId) = JwtIssuer.GenerateKey();
-            store.SaveSigningKeyPem(key.ExportPrivateKeyPem());
-            return new JwtIssuer(key, keyId);
+            var issuer = new JwtIssuer(key, keyId);
+            store.SaveSigningKeyPem(issuer.ExportPrivateKeyPem());
+            return issuer;
         }
 
         var existing = JwtIssuer.ImportPrivateKeyPem(pem);

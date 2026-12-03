@@ -21,7 +21,7 @@ public static class Pkce
 
     public static string GenerateVerifier()
     {
-        var bytes = RandomNumberGenerator.GetBytes(32);
+        var bytes = RandomNumberGenerator.GetBytes(43);
         var chars = new char[43];
         for (var i = 0; i < chars.Length; i++)
         {

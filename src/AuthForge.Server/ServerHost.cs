@@ -13,12 +13,19 @@ namespace AuthForge.Server;
 /// </summary>
 public static class ServerHost
 {
+    /// <summary>Builds the app around a service, bound to <paramref name="issuerUrl"/>.</summary>
     public static WebApplication CreateApp(AuthorizationService service, JwtIssuer issuer, IAuthStore store, string issuerUrl)
     {
         var builder = WebApplication.CreateBuilder();
         builder.WebHost.UseUrls(issuerUrl);
         var app = builder.Build();
+        ConfigureApp(app, service, issuer, store, issuerUrl);
+        return app;
+    }
 
+    /// <summary>Maps every endpoint onto an already-built app. Tests build the app with TestServer and call this directly.</summary>
+    public static void ConfigureApp(WebApplication app, AuthorizationService service, JwtIssuer issuer, IAuthStore store, string issuerUrl)
+    {
         app.MapGet("/", () => Results.Text(LandingPage(issuerUrl), "text/html"));
 
         app.MapGet("/health", () => Results.Json(new
@@ -164,8 +171,6 @@ public static class ServerHost
                 return Results.Json(ex.ToResponse(), statusCode: ex.HttpStatus);
             }
         });
-
-        return app;
     }
 
     /// <summary>Parses CLI args and serves until cancelled. The signing key is generated on first start and persisted in the data dir.</summary>
